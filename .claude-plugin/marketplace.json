@@ -1,0 +1,19 @@
+{
+  "name": "gilreathjw-marketplace",
+  "owner": {
+    "name": "gilreathjw",
+    "email": "gilreathjw@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "code-implementer",
+      "source": "./plugins/code-implementer",
+      "description": "Skills for writing implementation code (not tests), with a language-agnostic variant and a Scala-specific variant."
+    },
+    {
+      "name": "code-tester",
+      "source": "./plugins/code-tester",
+      "description": "Skills for writing tests (not implementation), with a language-agnostic variant and a Scala-specific variant."
+    }
+  ]
+}

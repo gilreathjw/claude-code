@@ -1,0 +1,9 @@
+{
+  "name": "code-implementer",
+  "version": "0.1.0",
+  "description": "Skills for implementing production code (not tests). Includes a language-agnostic skill and a Scala-specific skill tuned for Scala frameworks.",
+  "author": {
+    "name": "gilreathjw",
+    "email": "gilreathjw@gmail.com"
+  }
+}
