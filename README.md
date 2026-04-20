@@ -1,12 +1,12 @@
 # claude-code
 
-Marketplace (catalog) that lists multiple skill plugins
+Marketplace (catalog) that lists multiple skill plugins, specifically for Claude Code
 
 # Skills
 
 ## Creating a Skill
 
-In the Claude desktop app, naviage to `Customize` > `Skills` > `skill-creator` official skill
+In the Claude desktop app, navigate to `Customize` → `Skills` → `skill-creator` official skill
 
 It helps you build a skill through a process of
 
@@ -104,7 +104,9 @@ github.com/gilreathjw/claude-code/
 1) Make sure each teammate has read access to the private marketplace repo on GitHub
 2) Make sure each teammate's machine can already clone the repo from the terminal
 3) For convenience, have teammates add a GITHUB_TOKEN with repo scope to their `~/.zprofile`
-4) run `/plugin` commands inside an interactive Claude Code session 
+4) Using the marketplace is different depending on whether you are in Claude Code CLI or Claude Desktop.
+
+- If you are using Claude Code CLI, run `/plugin` commands inside an interactive Claude Code session
 
 ```bash
 /plugin marketplace add gilreathjw/claude-code
@@ -112,6 +114,8 @@ github.com/gilreathjw/claude-code/
 /plugin install code-tester@gilreathjw-marketplace
 /plugin marketplace update gilreathjw-marketplace       # pull updates from this marketplace's git repository
 ```
+
+- If you are using Claude Desktop, switch to the `Code` tab and navigate to `Customize` → `Personal Plugins +` → `+ Create Plugin` → `Add Marketplace`
 
 ## Using Multiple Marketplaces and Plugins
 
