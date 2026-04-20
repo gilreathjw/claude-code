@@ -71,10 +71,10 @@ A marketplace is a catalog that lists multiple plugins and where to fetch each o
 It has a `.claude-plugin/marketplace.json`, and a `plugins/` directory
 
 ```json
-// github.com/yourname/repository-name/.claude-plugin/marketplace.json
+// github.com/gilreathjw/claude-code/.claude-plugin/marketplace.json
 {
-  "name": "marketplace-name",
-  "owner": { "name": "Your Name" },
+  "name": "gilreathjw-marketplace",
+  "owner": { "name": "gilreathjw" },
   "plugins": [ ... ]
 }
 ```
@@ -84,7 +84,7 @@ It has a `.claude-plugin/marketplace.json`, and a `plugins/` directory
 You host the marketplace in a git repository
 
 ```bash
-github.com/yourname/repository-name/
+github.com/gilreathjw/claude-code/
 ├── .claude-plugin/marketplace.json
 └── plugins/
     ├── code-implementer/
@@ -107,10 +107,10 @@ github.com/yourname/repository-name/
 4) run `/plugin` commands inside an interactive Claude Code session 
 
 ```bash
-/plugin marketplace add yourname/repository-name
-/plugin install code-implementer@marketplace-name # install a specific skill from this marketplace
-/plugin install code-tester@marketplace-name
-/plugin marketplace update marketplace-name       # pull updates from this marketplace's git repository
+/plugin marketplace add gilreathjw/claude-code
+/plugin install code-implementer@gilreathjw-marketplace # install a specific skill from this marketplace
+/plugin install code-tester@gilreathjw-marketplace
+/plugin marketplace update gilreathjw-marketplace       # pull updates from this marketplace's git repository
 ```
 
 ## Using Multiple Marketplaces and Plugins
