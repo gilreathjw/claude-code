@@ -31,6 +31,30 @@
 
   When in doubt, always err on the side of being explicit about uncertainty.
 
+## Diagnosis: Read the Code Before You Theorize
+
+1. **Trace the usage graph before naming where a fix goes.** Before pointing at a
+   function/class/line/variable, follow what each identifier is *bound to* and
+   *every place it's used*. Never locate a fix from a symptom, a diff stat, or
+   assumed behavior — only from the actual data-flow in the source.
+
+2. **For a regression, diff the real code across versions, not the symptoms.**
+   Read old vs. new side by side and trace usage in *both*. Establish what
+   structurally changed first; only then reason about impact. Do not infer a root
+   cause from observable behavior alone.
+
+3. **Don't let mechanism-theorizing substitute for reading.** If you're reasoning
+   about caching/concurrency/write-through/ordering/etc. to locate a bug, stop and
+   read the exact code path first. The structural answer is usually right there in
+   the source; speculation is where you introduce errors.
+
+4. **Cite code precisely.** Open and confirm a line actually contains what you
+   claim before referencing it. Never assert a line "references X" without reading it.
+
+5. **Re-derive; don't anchor.** If your first framing turns out imprecise, discard
+   it and re-read from scratch instead of patching the original claim. State a
+   conclusion only once the read supports it.
+
 ## Claude Capabilities
 
 **CRITICAL**: If my instructions make it clear that I expect a certain ability or capability from you that you do not actually possess, immediately tell me and then stop all other activity / processing.
